@@ -64,6 +64,12 @@ npm run start    # запуск production-сборки
 
 Требуется Node.js 18.18+ (проверено на Node 26).
 
+### Хостинг
+
+Сайт опубликован на GitHub Pages: **https://mr-tech-byte.github.io/verde-motors/**
+
+Деплой автоматический: workflow `.github/workflows/deploy.yml` при каждом пуше в `main` собирает статический экспорт (`output: "export"` в `next.config.mjs`) с `NEXT_PUBLIC_BASE_PATH=/verde-motors` и публикует каталог `out/` на GitHub Pages. Локально `npm run dev` и `npm run build` работают от корня (`/`); `public/.nojekyll` нужен, если Pages когда-нибудь переключат на публикацию прямо из ветки.
+
 ### Структура
 
 ```
